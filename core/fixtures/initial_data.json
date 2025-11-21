@@ -1,0 +1,11 @@
+[
+  {
+    "model": "core.item",
+    "pk": 1,
+    "fields": {
+      "title": "Item de ejemplo",
+      "description": "Este es un item de ejemplo creado para probar la aplicación.",
+      "created_at": "2025-11-21T00:00:00Z"
+    }
+  }
+]
